@@ -43,8 +43,8 @@ export default function Navbar() {
           <div className="flex justify-between items-center h-16 lg:h-20">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 hover:scale-105 transition-transform duration-300 group">
-              <div className="h-10 w-10 rounded-xl bg-gradient-to-r from-blue-600 to-blue-700 flex items-center justify-center group-hover:rotate-12 transition-transform duration-300">
-                <Waves className="h-6 w-6 text-white" />
+              <div className="h-12 w-12 rounded-xl bg-gradient-to-r from-blue-600 to-blue-700 flex items-center justify-center group-hover:rotate-12 transition-transform duration-300">
+                <img src="/logo.png" alt="CartWave Logo" />
               </div>
               <div className="flex flex-col">
                 <span className="text-xl font-bold bg-gradient-to-r from-blue-600 to-blue-700 bg-clip-text text-transparent">

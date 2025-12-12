@@ -6,7 +6,7 @@ import { EscrowSection } from "@/app/_components/home/escrow-section"
 import { PaymentSection } from "@/app/_components/home/payment-section"
 import { PricingSection } from "@/app/_components/home/pricing-section"
 import { CTASection } from "@/app/_components/home/cta-section"
-import { Footer } from "@/app/_components/home/footer"
+
 
 export default function HomePage() {
   return (
@@ -18,7 +18,7 @@ export default function HomePage() {
       <PaymentSection />
       <PricingSection />
       <CTASection />
-      <Footer />
+      
     </div>
   )
 }

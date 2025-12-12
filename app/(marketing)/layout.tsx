@@ -1,5 +1,7 @@
+
 // src/app/(marketing)/layout.tsx
-import Navbar from '@/app/_components/layout/navbar'
+import Navbar from '@/app/_components/layout/navbar';
+import { Footer } from '@/app/_components/layout/footer';
 
 export default function MarketingLayout({
   children,
@@ -15,6 +17,7 @@ export default function MarketingLayout({
           {children}
         </div>
       </main>
+      <Footer />
     </>
   )
 }

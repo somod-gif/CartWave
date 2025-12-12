@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 // src/app/_components/home/cta-section.tsx
 "use client";
 
